@@ -4,6 +4,7 @@ module top_audio (
     input  wire btn_n1,
     input  wire btn_n2,
     input  wire btn_n3,
+    input  wire btn_n4,        // <-- botón de octava
     output wire i2s_bclk,
     output wire i2s_lrclk,
     output wire i2s_dacdat,
@@ -29,6 +30,7 @@ module top_audio (
         .btn_n1(btn_n1),
         .btn_n2(btn_n2),
         .btn_n3(btn_n3),
+        .btn_n4(btn_n4),       // <-- conectado
         .audio_out(audio_signal)
     );
 
